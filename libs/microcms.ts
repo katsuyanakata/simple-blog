@@ -24,7 +24,6 @@ export type Writer = {
 // ブログの型定義
 export type Blog = {
   title: string;
-  description: string;
   content: string;
   thumbnail?: MicroCMSImage;
   tags?: Tag[];
